@@ -1,0 +1,21 @@
+{
+  "defaultRoot": "~/src",
+  "patterns": [
+    {
+      "kind": "Handler",
+      "baseTypes": ["RequestHandler", "InternalRequestHandler"]
+    },
+    {
+      "kind": "MessageHandler",
+      "baseTypes": ["MessageHandler"]
+    },
+    {
+      "kind": "Controller",
+      "baseTypes": ["Controller", "ControllerBase"]
+    },
+    {
+      "kind": "GrpcService",
+      "baseTypes": ["GrpcService"]
+    }
+  ]
+}

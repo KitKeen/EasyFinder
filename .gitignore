@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Claude
+CLAUDE.md
